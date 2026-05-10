@@ -7,7 +7,7 @@ import java.util.List;
 import java.util.Properties;
 
 public class KafkaConsumerExample {
-
+//возможно неправильно настроил консумер
     public static void main(String[] args) {
         Properties config = new Properties();
         config.put(ConsumerConfig.BOOTSTRAP_SERVERS_CONFIG, "localhost:9092");
